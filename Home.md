@@ -3,7 +3,7 @@
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/ifOlqADq_7w/0.jpg)](https://www.youtube.com/watch?v=ifOlqADq_7w)
 
 
-### this video player widget use python Tinker package
+### this video player widget use python Tkinter package
 demonstrate how to : 
 * run movie
 * capture camera 
@@ -17,9 +17,9 @@ demonstrate how to :
 
 ### credits:
 ------------icons ---------------------------------------
-* play - Icon made by smashicons from www.flaticon.com
-* camera - Icon made by smashicons from www.flaticon.com
-* pause - Icon made by Freepik  from www.flaticon.com
-* stop  - Icon made by smashicons from www.flaticon.com
-* image -  Icon made by smashicons from www.flaticon.com
+* play - Icon made by **smashicons** from www.flaticon.com
+* camera - Icon made by **smashicons** from www.flaticon.com
+* pause - Icon made by **Freepik** from www.flaticon.com
+* stop  - Icon made by **smashicons** from www.flaticon.com
+* image -  Icon made by **smashicons** from www.flaticon.com
  
