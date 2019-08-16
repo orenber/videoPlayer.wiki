@@ -11,6 +11,7 @@ demonstrate how to :
 * stop the movie
 * show single image  
 * run algorithm for the given frame by pressing on the "run algo" bottom 
+* resize the frame image automaticly 
 
 +it can be embedded on your application
  
